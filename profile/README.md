@@ -6,32 +6,60 @@
   </picture>
 </p>
 
-<p align="center"><b>One key. No 429.</b> <sub>(«Один ключ. Без 429.»)</sub></p>
+<p align="center"><b>API429 — Multi-Model AI API Gateway (138 models · OpenAI-compatible &amp; Anthropic Messages)</b></p>
 
 <p align="center">
-  <img alt="OpenAI-compatible" src="https://img.shields.io/badge/API-OpenAI--compatible-0d0e10?labelColor=0d0e10&color=c8f03c&style=flat-square">
+  <img alt="OpenAI-compatible" src="https://img.shields.io/badge/API-OpenAI%20%2B%20Anthropic%20%2B%20Gemini-0d0e10?labelColor=0d0e10&color=c8f03c&style=flat-square">
   <img alt="base URL" src="https://img.shields.io/badge/base%20URL-gateway.api429.com%2Fv1-0d0e10?labelColor=0d0e10&color=f2f1ec&style=flat-square">
+  <img alt="models" src="https://img.shields.io/badge/Catalog-138%20models-0d0e10?labelColor=0d0e10&color=f2f1ec&style=flat-square">
 </p>
 
-### Open-source tools for surviving AI API rate limits
+### Unified AI API gateway &amp; open-source starter kits
 
-We build **API429**, an AI API gateway named after the error everyone hates. Here we share small, provider-agnostic tools for handling `429`s, retries and fallbacks with any OpenAI-compatible API.
+We build **[API429](https://api429.com/)** — a single API key and unified balance for **138** text, image, video, and voice models, including **Claude 5.5**, **GPT 6.1 Sol**, **Gemini 3.8 Flash**, **Nano Banana 2 &amp; Nano Banana 3** (`gemini-nano-banana-3`), **Lancelot Video** (`lancelot-video`), and **ElevenLabs v4**.
+
+Here we publish MIT-licensed, zero-dependency tools, workflow starters, and offline verifiers for production integrations.
 
 ### Start here
 
 | Repository | What it does |
 |---|---|
-| [**429-survival-kit**](https://github.com/api429/429-survival-kit) | Tell rate limits, quota caps and overloads apart. Backoff with jitter, retry budgets, fallback models. Works with OpenAI, llama.cpp server, vLLM, Ollama and other gateways. MIT |
+| [**429-survival-kit**](https://github.com/api429/429-survival-kit) | Tell rate limits, quota caps and overloads apart. Backoff with jitter, retry budgets, fallback models for any OpenAI-compatible API. MIT |
+| [**claude-code-api429-starter**](https://github.com/api429/claude-code-api429-starter) | Run **Claude Code CLI** via `ANTHROPIC_BASE_URL=https://gateway.api429.com` (`POST /v1/messages`) + offline config verifier. MIT |
+| [**comfyui-api429-nano-banana-starter**](https://github.com/api429/comfyui-api429-nano-banana-starter) | ComfyUI workflow &amp; offline verifier for **Nano Banana 2** (`gemini-3.1-flash-image`) and **Nano Banana 3** (`gemini-nano-banana-3`). MIT |
+| [**api429-lancelot-video-pipeline**](https://github.com/api429/api429-lancelot-video-pipeline) | Python 3.10+ CLI for **Lancelot Video** (`lancelot-video`: 10s 720p clips with audio, `16:9` &amp; `9:16`, up to 10 references, `$0.01` promo). MIT |
+| [**wb-ozon-cards-api429-starter**](https://github.com/api429/wb-ozon-cards-api429-starter) | Wildberries &amp; Ozon seller pipeline: structured SKU copy, **Nano Banana 3** product visuals, review replies &amp; batch cost estimator. MIT |
+| [**n8n-api429-workflow-starter**](https://github.com/api429/n8n-api429-workflow-starter) | Non-active **n8n** HTTP Request workflow template (`POST /v1/chat/completions`) + offline validator. MIT |
+| [**telegram-bot-api429-starter**](https://github.com/api429/telegram-bot-api429-starter) | Zero-dependency Python 3.10+ private **Telegram bot** (chat + ElevenLabs TTS) with `update_id` duplicate protection. MIT |
 
-### About API429
+### Supported wire contracts
 
-- One OpenAI-compatible key and one balance for GPT, Claude, Gemini, Grok, plus image, video and voice models
-- Switching models is one `model` string; base URL: `https://gateway.api429.com/v1`
-- Public per-model prices, up to 70% less than standard API rates on selected models (see the site for current prices and the date they were checked)
-- We can't make provider limits disappear, and nobody honestly can. We help fewer of your jobs die from them
+| Protocol | Endpoint | Auth header |
+|---|---|---|
+| OpenAI Chat Completions | `POST https://gateway.api429.com/v1/chat/completions` | `Authorization: Bearer $API429_API_KEY` |
+| OpenAI Responses API (Codex CLI) | `POST https://gateway.api429.com/v1/responses` | `Authorization: Bearer $API429_API_KEY` |
+| Anthropic Messages (Claude Code) | `POST https://gateway.api429.com/v1/messages` | `x-api-key: $ANTHROPIC_API_KEY` |
+| Google GenerateContent | `POST https://gateway.api429.com/v1beta/models/{model}:generateContent` | `x-goog-api-key: $API429_API_KEY` |
+| Image Generation (Nano Banana 2/3, GPT Image 2) | `POST https://gateway.api429.com/v1/images/generations` | `Authorization: Bearer $API429_API_KEY` |
+| Video Generation (Lancelot Video) | `POST https://gateway.api429.com/v1/videos/generations` | `Authorization: Bearer $API429_API_KEY` |
+| Text-to-Speech (ElevenLabs v4) | `POST https://gateway.api429.com/v1/audio/speech` | `Authorization: Bearer $API429_API_KEY` |
+| Available models for your key | `GET https://gateway.api429.com/v1/models` | `Authorization: Bearer $API429_API_KEY` |
 
-**[Create an API429 account](https://client.api429.com/client/registration?ref=tca4xm29&utm_source=github&utm_medium=org_readme&utm_campaign=org_profile)**
+### Documentation &amp; machine-readable specs
+
+- **Docs &amp; Quick Start:** [api429.com/docs](https://api429.com/docs) · [English Docs](https://api429.com/en/docs)
+- **Live Model Catalog &amp; Rates:** [api429.com/models](https://api429.com/models) · [Pricing Comparisons](https://api429.com/pricing)
+- **Migration &amp; Guides:** [OpenRouter Alternative](https://api429.com/openrouter-alternative) · [Nano Banana API](https://api429.com/nano-banana-api) · [Video API](https://api429.com/video-api)
+- **For LLMs &amp; Agents:** [llms.txt](https://api429.com/llms.txt) · [OpenAPI 3.1](https://api429.com/api/public/openapi.json)
+
+### Billing &amp; test balance
+
+- One prepaid USD balance across all models and API429 Studio ([api429.com/studio](https://api429.com/studio))
+- Payment methods: Russian bank card, B2B bank invoice with closing accounting documents, USDT and TON
+- Test credit: **$10** via [@api429bonus_bot](https://t.me/api429bonus_bot) + **$0.50** in Studio after email confirmation
+
+**[Create an API429 account](https://client.api429.com/admin-panel/front-max/client/registration)**
 
 X: [@api429com](https://x.com/api429com) · Support: support@api429.com
 
-<sub>OpenAI, Anthropic, Google and xAI are trademarks of their owners. API429 is not affiliated with them.</sub>
+<sub>OpenAI, Anthropic, Google, xAI and ElevenLabs are trademarks of their respective owners. API429 is not affiliated with them.</sub>
