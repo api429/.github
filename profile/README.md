@@ -60,6 +60,6 @@ Here we publish MIT-licensed, zero-dependency tools, workflow starters, and offl
 
 **[Create an API429 account](https://client.api429.com/admin-panel/front-max/client/registration)**
 
-[API429 on G2](https://www.g2.com/products/api429/reviews) · X: [@api429com](https://x.com/api429com) · Support: support@api429.com
+[API429 on G2](https://www.g2.com/products/api429/reviews) · [Capterra](https://www.capterra.com/p/10312667/API429/) · [GetApp](https://www.getapp.com/all-software/a/api429/) · [Software Advice](https://www.softwareadvice.com/product/820204-API429/) · X: [@api429com](https://x.com/api429com) · Support: support@api429.com
 
 <sub>OpenAI, Anthropic, Google, xAI and ElevenLabs are trademarks of their respective owners. API429 is not affiliated with them.</sub>
