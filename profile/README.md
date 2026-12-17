@@ -14,9 +14,11 @@
   <img alt="models" src="https://img.shields.io/badge/Catalog-138%20models-0d0e10?labelColor=0d0e10&color=f2f1ec&style=flat-square">
 </p>
 
+[Explore the platform](https://api429.com/?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=quickstart)
+
 ### Unified AI API gateway &amp; open-source starter kits
 
-We build **[API429](https://api429.com/)** — a single API key and unified balance for **138** text, image, video, and voice models, including **Claude 5.5**, **GPT 6.1 Sol**, **Gemini 3.8 Flash**, **Nano Banana 2 &amp; Nano Banana 3** (`gemini-nano-banana-3`), **Lancelot Video** (`lancelot-video`), and **ElevenLabs v4**.
+We build **[API429](https://api429.com/?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide)** — a single API key and unified balance for **138** text, image, video, and voice models, including **Claude 5.5**, **GPT 6.1 Sol**, **Gemini 3.8 Flash**, **Nano Banana 2 &amp; Nano Banana 3** (`gemini-nano-banana-3`), **Lancelot Video** (`lancelot-video`), and **ElevenLabs v4**.
 
 Here we publish MIT-licensed, zero-dependency tools, workflow starters, and offline verifiers for production integrations.
 
@@ -47,18 +49,18 @@ Here we publish MIT-licensed, zero-dependency tools, workflow starters, and offl
 
 ### Documentation &amp; machine-readable specs
 
-- **Docs &amp; Quick Start:** [api429.com/docs](https://api429.com/docs) · [English Docs](https://api429.com/en/docs)
-- **Live Model Catalog &amp; Rates:** [api429.com/models](https://api429.com/models) · [Pricing Comparisons](https://api429.com/pricing)
-- **Migration &amp; Guides:** [OpenRouter Alternative](https://api429.com/openrouter-alternative) · [Nano Banana API](https://api429.com/nano-banana-api) · [Video API](https://api429.com/video-api)
-- **For LLMs &amp; Agents:** [llms.txt](https://api429.com/llms.txt) · [OpenAPI 3.1](https://api429.com/api/public/openapi.json)
+- **Docs &amp; Quick Start:** [api429.com/docs](https://api429.com/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide) · [English Docs](https://api429.com/en/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide)
+- **Live Model Catalog &amp; Rates:** [api429.com/models](https://api429.com/models?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide) · [Pricing Comparisons](https://api429.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide)
+- **Migration &amp; Guides:** [OpenRouter Alternative](https://api429.com/openrouter-alternative?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide) · [Nano Banana API](https://api429.com/nano-banana-api?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide) · [Video API](https://api429.com/video-api?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide)
+- **For LLMs &amp; Agents:** [llms.txt](https://api429.com/llms.txt?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide) · [OpenAPI 3.1](https://api429.com/api/public/openapi.json?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide)
 
 ### Billing &amp; test balance
 
-- One prepaid USD balance across all models and API429 Studio ([api429.com/studio](https://api429.com/studio))
+- One prepaid USD balance across all models and API429 Studio ([api429.com/studio](https://api429.com/studio?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide))
 - Payment methods: Russian bank card, B2B bank invoice with closing accounting documents, USDT and TON
 - Test credit: **$10** via [@api429bonus_bot](https://t.me/api429bonus_bot) + **$0.50** in Studio after email confirmation
 
-**[Create an API429 account](https://client.api429.com/admin-panel/front-max/client/registration)**
+**[Create an API429 account](https://client.api429.com/admin-panel/front-max/client/registration?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide)**
 
 [API429 on G2](https://www.g2.com/products/api429/reviews) · [Capterra](https://www.capterra.com/p/10312667/API429/) · [GetApp](https://www.getapp.com/all-software/a/api429/) · [Software Advice](https://www.softwareadvice.com/product/820204-API429/) · X: [@api429com](https://x.com/api429com) · Support: support@api429.com
 
