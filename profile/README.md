@@ -21,6 +21,16 @@ We build **[API429](https://api429.com/?utm_source=github&utm_medium=readme&utm_
 
 Here we publish MIT-licensed tools, workflow starters, and offline verifiers for production integrations.
 
+### Search and campaign tools
+
+| Task | What to try |
+|---|---|
+| Find pages to review | [Search Console Opportunities](https://github.com/api429/search-console-opportunities) compares CTR with other rows in a similar position range in your own export. |
+| Check what changed | [Page Change Brief](https://github.com/api429/page-change-brief) compares two saved HTML files and points to the exact lines where robots directives, canonical links or text changed. |
+| Tag campaign links | [Campaign Link Studio](https://github.com/api429/campaign-link-studio) builds UTM links in your browser, catches conflicting tags and exports a CSV. |
+
+All three work locally with sample data. Page Change Brief also offers an optional AI ranking step that requires a key and confirmation.
+
 ### Tools for small shops
 
 | Task | Try it locally |
