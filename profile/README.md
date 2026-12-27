@@ -19,12 +19,16 @@
 
 We build **[API429](https://api429.com/?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide)** — a single API key and unified balance for text, image, video, and voice models, including **Claude 5.5**, **GPT 6.1 Sol**, **Gemini 3.8 Flash**, **Nano Banana 2 &amp; Nano Banana 3** (`gemini-nano-banana-3`), **Lancelot Video** (`lancelot-video`), and **ElevenLabs v4**.
 
-Here we publish MIT-licensed, zero-dependency tools, workflow starters, and offline verifiers for production integrations.
+Here we publish MIT-licensed tools, workflow starters, and offline verifiers for production integrations.
 
 ### Tools you can try without an API key
 
 | Task | Repository | What to expect |
 |---|---|---|
+| Compare two models or prompt versions | [blind-answer-lab](https://github.com/api429/blind-answer-lab) | Open index.html and vote on five examples before seeing the model labels. |
+| Ask a question about a handbook | [docs-answer-agent](https://github.com/api429/docs-answer-agent) | Find a passage by line number. Read the selected excerpts before opting into a model call. |
+| Find a quote in a video | [transcript-search-mcp](https://github.com/api429/transcript-search-mcp) | Search local SRT and WebVTT files from an MCP client and get timecodes with neighboring lines. |
+| Route a support ticket with Vercel AI SDK | [ai-sdk-gateway-starter](https://github.com/api429/ai-sdk-gateway-starter) | Try a streaming response and a validated routing decision with a local fixture. |
 | Check a Codex, Cursor or Claude Code config | [mcp-config-doctor](https://github.com/api429/mcp-config-doctor) | Find a misplaced token reference without printing the token. |
 | Connect Open WebUI | [open-webui-connection-kit](https://github.com/api429/open-webui-connection-kit) | Check a sample environment offline. The optional local chat setup uses a real key. |
 | Reproduce a broken streaming response | [chat-stream-fixtures](https://github.com/api429/chat-stream-fixtures) | Serve five predictable test cases on localhost, including a cut stream and an HTTP 429. |
