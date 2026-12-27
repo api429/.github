@@ -6,23 +6,47 @@
   </picture>
 </p>
 
-<p align="center"><b>API429 — Multi-Model AI API Gateway (138 models · OpenAI-compatible &amp; Anthropic Messages)</b></p>
+<p align="center"><b>API429 — Multi-Model AI API Gateway (OpenAI-compatible &amp; Anthropic Messages)</b></p>
 
 <p align="center">
   <img alt="OpenAI-compatible" src="https://img.shields.io/badge/API-OpenAI%20%2B%20Anthropic%20%2B%20Gemini-0d0e10?labelColor=0d0e10&color=c8f03c&style=flat-square">
   <img alt="base URL" src="https://img.shields.io/badge/base%20URL-gateway.api429.com%2Fv1-0d0e10?labelColor=0d0e10&color=f2f1ec&style=flat-square">
-  <img alt="models" src="https://img.shields.io/badge/Catalog-138%20models-0d0e10?labelColor=0d0e10&color=f2f1ec&style=flat-square">
 </p>
 
 [Explore the platform](https://api429.com/?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=quickstart)
 
 ### Unified AI API gateway &amp; open-source starter kits
 
-We build **[API429](https://api429.com/?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide)** — a single API key and unified balance for **138** text, image, video, and voice models, including **Claude 5.5**, **GPT 6.1 Sol**, **Gemini 3.8 Flash**, **Nano Banana 2 &amp; Nano Banana 3** (`gemini-nano-banana-3`), **Lancelot Video** (`lancelot-video`), and **ElevenLabs v4**.
+We build **[API429](https://api429.com/?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide)** — a single API key and unified balance for text, image, video, and voice models, including **Claude 5.5**, **GPT 6.1 Sol**, **Gemini 3.8 Flash**, **Nano Banana 2 &amp; Nano Banana 3** (`gemini-nano-banana-3`), **Lancelot Video** (`lancelot-video`), and **ElevenLabs v4**.
 
 Here we publish MIT-licensed, zero-dependency tools, workflow starters, and offline verifiers for production integrations.
 
-### Start here
+### Tools you can try without an API key
+
+| Task | Repository | What to expect |
+|---|---|---|
+| Check a Codex, Cursor or Claude Code config | [mcp-config-doctor](https://github.com/api429/mcp-config-doctor) | Find a misplaced token reference without printing the token. |
+| Connect Open WebUI | [open-webui-connection-kit](https://github.com/api429/open-webui-connection-kit) | Check a sample environment offline. The optional local chat setup uses a real key. |
+| Reproduce a broken streaming response | [chat-stream-fixtures](https://github.com/api429/chat-stream-fixtures) | Serve five predictable test cases on localhost, including a cut stream and an HTTP 429. |
+| Debug tool calls in a saved stream | [llm-stream-inspector](https://github.com/api429/llm-stream-inspector) | Reassemble interleaved arguments and check the end of the stream. |
+| Estimate token costs from a JSONL file | [llm-usage-ledger](https://github.com/api429/llm-usage-ledger) | Apply your own rates and see which records are missing prices or usage. |
+| Turn timestamped transcripts into subtitles | [whisper-caption-kit](https://github.com/api429/whisper-caption-kit) | Convert timed Whisper JSON to SRT or WebVTT and adjust the timing. |
+| Test a retry policy | [retry-lab](https://github.com/api429/retry-lab) | Replay a 10,000-job experiment and compare extra requests across four batch sizes. |
+
+#### Try a failed stream in two terminals
+
+Clone [chat-stream-fixtures](https://github.com/api429/chat-stream-fixtures) and [llm-stream-inspector](https://github.com/api429/llm-stream-inspector) into the same parent directory. From that directory, run `python3 chat-stream-fixtures/server.py` in one terminal. In the second, use Node.js 22 or later and curl.
+
+```sh
+curl -fsS http://127.0.0.1:8765/v1/chat/completions \
+  -H 'Content-Type: application/json' \
+  -d '{"model":"truncated","stream":true,"messages":[{"role":"user","content":"test"}]}' \
+  | node llm-stream-inspector/cli.js
+```
+
+The inspector should report a missing `[DONE]` marker and exit with status 1. Change `truncated` to `tools` and run again to see two complete tool calls. Stop the server with Ctrl+C.
+
+### Starter kits
 
 | Repository | What it does |
 |---|---|
