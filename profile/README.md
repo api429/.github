@@ -21,6 +21,20 @@ We build **[API429](https://api429.com/?utm_source=github&utm_medium=readme&utm_
 
 Here we publish MIT-licensed tools, workflow starters, and offline verifiers for production integrations.
 
+### Everyday developer tools
+
+| Task | Start here |
+|---|---|
+| Check a website | [Site SEO MCP](https://github.com/api429/site-seo-mcp) inspects a saved HTML page or an approved public HTTPS host from an MCP client or terminal. |
+| Monitor prices | [Price Watch Agent](https://github.com/api429/price-watch-agent) tracks price and stock changes for products with structured offers. |
+| Audit AI spend | [AI Spend Dashboard](https://github.com/api429/ai-spend-dashboard) shows cost by day, model and project from a CSV or a Usage Ledger report. |
+| Build a Telegram assistant | [Telegram Agent Builder](https://github.com/api429/telegram-agent-builder) lets you test FAQ replies locally before connecting a bot. |
+| Find a source | [PDF Citation Search](https://github.com/api429/pdf-citation-search) returns matching passages with page numbers and optional OCR. |
+| Review code in VS Code | [Selection Assistant](https://github.com/api429/api429-vscode/releases) sends a selected snippet for explanation, review or tests after confirmation. |
+| Compare model answers | [Model Compare Studio](https://github.com/api429/model-compare-studio) runs one prompt across two or three models and exports a pair for Blind Answer Lab. |
+
+Remote model calls require a key and may incur charges. Try the built-in examples first where available.
+
 ### Search and campaign tools
 
 | Task | What to try |
