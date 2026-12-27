@@ -21,6 +21,23 @@ We build **[API429](https://api429.com/?utm_source=github&utm_medium=readme&utm_
 
 Here we publish MIT-licensed tools, workflow starters, and offline verifiers for production integrations.
 
+### Tools for small shops
+
+| Task | Try it locally |
+|---|---|
+| Decide what to reorder | [Stock Cover Planner](https://github.com/api429/stock-cover-planner) estimates shortages from the last 30 days of sales. |
+| Compare suppliers | [Quote Compare](https://github.com/api429/quote-compare) checks minimum orders, pack sizes and shipping for a full basket. |
+| Check a product feed | [Catalog Preflight](https://github.com/api429/catalog-preflight) catches common Yandex Market XML errors before you upload. |
+| Find items that need attention | [Review Inbox](https://github.com/api429/review-inbox) groups reviews by product, rating and theme. You can optionally draft one reply through API429. |
+
+**Try a complete purchase calculation.** Open the planner demo and select **Supplier basket · CSV**. Put the file next to `compare.py` in Quote Compare. Run the following command with Python 3.11 or later.
+
+```sh
+python3 compare.py basket.local.csv examples/offers.csv --currency USD
+```
+
+The sample basket needs 23 bags of coffee and 13 packs of tea. Hill delivers both for $55.80. Port charges $57.00. The third vendor only supplies tea. The CSV keeps the exact quantities so each vendor's pack size is applied once.
+
 ### Tools you can try without an API key
 
 | Task | Repository | What to expect |
