@@ -58,7 +58,7 @@ Here we publish MIT-licensed, zero-dependency tools, workflow starters, and offl
 
 - One prepaid USD balance across all models and API429 Studio ([api429.com/studio](https://api429.com/studio?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide))
 - Payment methods: Russian bank card, B2B bank invoice with closing accounting documents, USDT and TON
-- Test credit: **$10** via [@api429bonus_bot](https://t.me/api429bonus_bot) + **$0.50** in Studio after email confirmation
+- Welcome credit: **$10** ($3 for confirming Discord or subscribing to Telegram via [@api429bonus_bot](https://t.me/api429bonus_bot) + $7 after a $5+ top-up) + **$0.50** in Studio after email confirmation
 
 **[Create an API429 account](https://client.api429.com/admin-panel/front-max/client/registration?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=guide)**
 
